@@ -30,7 +30,7 @@ To run the project locally:
    ```
 2. Navigate to the project folder:
    ```bash
-   cd simon-says-game
+   cd Simon-Says-Game
    ```
 3. Open `index.html` in any web browser.
 
